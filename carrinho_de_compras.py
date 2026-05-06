@@ -1,4 +1,4 @@
-print("=== Carrinho de Compras ===")
+print("=== Carrinho de Compras ===\n")
 total = 0
 carrinho =[]
 while True :
